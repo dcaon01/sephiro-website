@@ -10,7 +10,7 @@
 /*
  * ─────────────────────────────────────────────────
  *  Sephiro — Software modeling palette
- *  Dark-first · Neutral surfaces · Violet accent
+ *  Light-first · Neutral surfaces · Violet accent
  *
  *  Brand colors:
  *    #733ff9  electric violet   oklch(0.50 0.26 290)
@@ -38,7 +38,7 @@
   --background: oklch(0.985 0.005 290);
   --foreground: oklch(0.145 0.015 290);
 
-  --card: oklch(1.00 0 0);
+  --card: oklch(0.993 0.003 290);
   --card-foreground: oklch(0.145 0.015 290);
 
   --popover: oklch(1.00 0 0);
@@ -109,7 +109,7 @@
 }
 
 .dark {
-  /* ── Dark mode (primary) ──────────────────────── */
+  /* ── Dark mode (opt-in) ───────────────────────── */
 
   /*
    * Achromatic surface stack from #1a1a1a.

@@ -12,8 +12,8 @@ const SITE_URL = (import.meta.env.VITE_SITE_URL || "https://sephiro.app").replac
 );
 
 // Runs synchronously in <head> before paint & hydration: applies the saved
-// theme (default dark) so light-mode users never see a dark flash.
-const THEME_FOUC_SCRIPT = `try{var m=document.cookie.match(/(?:^|; )theme=([^;]+)/);var light=m&&decodeURIComponent(m[1])==='light';document.documentElement.classList.toggle('dark',!light);}catch(e){document.documentElement.classList.add('dark');}`;
+// theme (default light, dark only if chosen) so dark-mode users never see a light flash.
+const THEME_FOUC_SCRIPT = `try{var m=document.cookie.match(/(?:^|; )theme=([^;]+)/);var dark=!!m&&decodeURIComponent(m[1])==='dark';document.documentElement.classList.toggle('dark',dark);}catch(e){}`;
 
 export default function Head() {
   const pageContext = usePageContext();
