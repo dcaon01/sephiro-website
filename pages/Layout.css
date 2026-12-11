@@ -38,10 +38,10 @@
   --background: oklch(0.985 0.005 290);
   --foreground: oklch(0.145 0.015 290);
 
-  --card: oklch(0.993 0.003 290);
+  --card: oklch(0.975 0.014 293);
   --card-foreground: oklch(0.145 0.015 290);
 
-  --popover: oklch(1.00 0 0);
+  --popover: oklch(0.985 0.005 290);
   --popover-foreground: oklch(0.145 0.015 290);
 
   /* Primary: electric violet #733ff9 */
