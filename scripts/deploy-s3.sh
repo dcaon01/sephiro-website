@@ -2,7 +2,7 @@
 # Deploy the prerendered site (dist/client) to S3 + invalidate CloudFront.
 #
 # Reads config from the repo-root .env (gitignored):
-#   AWS_PROFILE                 AWS CLI profile (e.g. damiano-sephiro)
+#   AWS_PROFILE                 AWS CLI profile (e.g. damiano-devfront)
 #   S3_BUCKET                   target bucket (e.g. sephiro-website)
 #   AWS_REGION                  bucket region (e.g. eu-west-1)
 #   CLOUDFRONT_DISTRIBUTION_ID  distribution to invalidate (optional)
